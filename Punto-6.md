@@ -1,0 +1,1 @@
+Las wikis son una sección de nuestro repositorio en la que podemos poner información sobre nuestro proyecto tal como compartir información más extensa del mismo, documentación, como usarlo, como fue diseñado o sus principios básicos.
